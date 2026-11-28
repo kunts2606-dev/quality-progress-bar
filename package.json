@@ -1,0 +1,14 @@
+{
+  "name": "quality-progress-bar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node scripts/build.mjs" },
+  "dependencies": {
+    "motion": "14.14.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

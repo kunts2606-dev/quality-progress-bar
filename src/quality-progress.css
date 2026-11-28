@@ -1,0 +1,9 @@
+.quality-progress { text-align:center; color:var(--quality-text,#212124) }
+.quality-score-scale { width:min(256px,100%); margin-inline:auto; border-radius:99px; overflow:hidden }
+.quality-score-scale svg { display:block; width:100%; height:auto }
+.quality-score-track { fill:var(--quality-track,#f2f3f5) }
+.quality-score-glint { fill:var(--quality-glint,#fff) }
+.quality-progress-caption { position:relative; margin-top:16px; min-height:24px; font:500 16px/24px system-ui,sans-serif }
+.quality-progress-caption span { display:inline-block }
+.quality-progress-caption strong { margin-left:4px; font-variant-numeric:tabular-nums }
+.quality-progress[data-level=loading] .quality-progress-caption { color:var(--quality-muted,#656771) }
